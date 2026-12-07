@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "updated_at": "2026-11-30T13:07:19.442066+09:00",
-    "reporting_week": 49,
+    "updated_at": "2026-12-07T13:10:42.903321+09:00",
+    "reporting_week": 50,
     "year": 2026,
     "schema_version": 2,
     "schema_notes": "v2: country 필드 추가, 2년치 월별 데이터 (2024-06 ~ 2026-05), 태국·이집트 PMI 신규 추가",
